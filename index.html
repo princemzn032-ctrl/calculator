@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scientific Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+
+<div class="display">
+<div id="history"></div>
+<div id="display">0</div>
+</div>
+
+<div class="buttons">
+
+<button onclick="clearDisplay()">AC</button>
+<button onclick="backspace()">DEL</button>
+<button onclick="appendOperator('(')">(</button>
+<button onclick="appendOperator(')')">)</button>
+<button onclick="appendOperator('/')">÷</button>
+
+<button onclick="scientific('sin')">sin</button>
+<button onclick="scientific('cos')">cos</button>
+<button onclick="scientific('tan')">tan</button>
+<button onclick="scientific('sqrt')">√</button>
+<button onclick="appendOperator('*')">×</button>
+
+<button onclick="scientific('log')">log</button>
+<button onclick="scientific('ln')">ln</button>
+<button onclick="scientific('pow2')">x²</button>
+<button onclick="scientific('pow3')">x³</button>
+<button onclick="appendOperator('-')">-</button>
+
+<button onclick="scientific('pi')">π</button>
+<button onclick="scientific('e')">e</button>
+<button onclick="scientific('factorial')">x!</button>
+<button onclick="scientific('inverse')">1/x</button>
+<button onclick="appendOperator('+')">+</button>
+
+<button onclick="appendNumber('7')">7</button>
+<button onclick="appendNumber('8')">8</button>
+<button onclick="appendNumber('9')">9</button>
+<button onclick="scientific('percent')">%</button>
+<button onclick="calculate()" class="equal">=</button>
+
+<button onclick="appendNumber('4')">4</button>
+<button onclick="appendNumber('5')">5</button>
+<button onclick="appendNumber('6')">6</button>
+<button onclick="toggleSign()">±</button>
+
+<button onclick="appendNumber('1')">1</button>
+<button onclick="appendNumber('2')">2</button>
+<button onclick="appendNumber('3')">3</button>
+
+<button class="zero" onclick="appendNumber('0')">0</button>
+<button onclick="appendNumber('.')">.</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
